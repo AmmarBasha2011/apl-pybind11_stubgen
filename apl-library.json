@@ -1,0 +1,20 @@
+{
+  "name": "pybind11_stubgen",
+  "package": "pybind11-stubgen",
+  "version": "1.0.0",
+  "title": "مكتبة pybind11_stubgen — مكتبة pybind11_stubgen للغة APL للغة APL",
+  "description": "مكتبة pybind11_stubgen للغة APL. كلمات عربية للغة APL تلف حزمة pybind11_stubgen.",
+  "entry": "pybind11_stubgen_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pybind11-stubgen"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pybind11_stubgen"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pybind11_stubgen"
+}
